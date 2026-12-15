@@ -24,6 +24,7 @@ PATCHES = [
     (0x115553E, "EB0D", "quality deny-list bypass"),
     (0xBAD440, "C6420400C3", "file transfer VIP prompt suppressed"),
     (0x10C2C50, "C6415000C3", "terminal/file transfer connection prompt suppressed"),
+    (0x13755E2, "E98600000090", "file transfer rate limiter bypassed (full speed)"),
 ]
 
 k = ctypes.WinDLL("kernel32", use_last_error=True)

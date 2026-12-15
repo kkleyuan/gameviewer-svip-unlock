@@ -53,6 +53,8 @@ PATCHES = [
      "file transfer VIP prompt decision -> show=false"),
     (0x10C2C50, bytes.fromhex("4055535657"), bytes.fromhex("C6415000C3"),
      "connection membership prompt (terminal/file transfer) -> no prompt"),
+    (0x13755E2, bytes.fromhex("0F8485000000"), bytes.fromhex("E98600000090"),
+     "file transfer rate limiter consume -> always no wait (full speed)"),
 ]
 
 DEFAULT_EXE = r"D:\Program Files\Netease\GameViewer\bin\GameViewer.exe"

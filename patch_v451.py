@@ -49,6 +49,10 @@ PATCHES = [
      "fps deny-list bypass -> comparator"),
     (0x115553E, bytes.fromhex("750D"), bytes.fromhex("EB0D"),
      "quality deny-list bypass -> comparator"),
+    (0xBAD440, bytes.fromhex("48895C2410"), bytes.fromhex("C6420400C3"),
+     "file transfer VIP prompt decision -> show=false"),
+    (0x10C2C50, bytes.fromhex("4055535657"), bytes.fromhex("C6415000C3"),
+     "connection membership prompt (terminal/file transfer) -> no prompt"),
 ]
 
 DEFAULT_EXE = r"D:\Program Files\Netease\GameViewer\bin\GameViewer.exe"

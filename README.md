@@ -5,7 +5,7 @@
 - 目标文件：`bin\GameViewer.exe`
 - 版本：`4.51.0.7252`
 - SHA-256：`ed9461080308db61af98ad886fceac776b411994cb4159183a82709adbade4eb`
-- 结果：14/14 补丁生效；界面显示 SVIP；`EvaluateFeatureEnabled` 对免费/无权益决策返回 `allowed=1`；码率上限 1 GB/s。
+- 结果：16/16 补丁生效；界面显示 SVIP；`EvaluateFeatureEnabled` 对免费/无权益决策返回 `allowed=1`；码率上限 1 GB/s；文件传输与终端的会员提示已关闭。
 
 详细原理、补丁表与验证记录见 [方案.md](方案.md)。
 
@@ -25,7 +25,7 @@ python patch_v451.py revert "D:\Program Files\Netease\GameViewer\bin\GameViewer.
 python verify_features_v451.py
 ```
 
-验收项：补丁字节、`GetMemberType`、`GetMemberDisplayStatus`、码率上限、帧率/画质比较器、`EvaluateFeatureEnabled` 合成决策。
+验收项：16 处补丁字节、`GetMemberType`、`GetMemberDisplayStatus`、码率上限、帧率/画质比较器、`EvaluateFeatureEnabled` 合成决策、文件传输/终端会员提示抑制。
 
 ## 文件
 
